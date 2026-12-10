@@ -8,6 +8,26 @@ I’m a Computer Science (IoT) student at Christ University, interested in build
 
 ## Selected projects
 
+### [FLOWGRID](https://github.com/Abhayraj0Anegundi/FLOWGRID)
+
+A distributed task execution platform built around durable queueing and independently operating workers. It provides task submission, execution tracking, retries, cancellation, failure handling, and live service monitoring through a web dashboard.
+
+<p align="center">
+  <a href="https://flowgrid-demo.onrender.com">
+    <img src="https://flowgrid-demo.onrender.com" alt="FLOWGRID live dashboard" width="100%">
+  </a>
+</p>
+
+- **Focus:** distributed task processing · durable queueing · worker coordination · retries and recovery · service health monitoring
+- **Stack:** Python · FastAPI · React · TypeScript · PostgreSQL · Redis Streams
+- **Explore:** [Source code](https://github.com/Abhayraj0Anegundi/FLOWGRID) · [Live dashboard](https://flowgrid-demo.onrender.com) · [API documentation](https://flowgrid-demo-api.onrender.com/docs)
+
+<details>
+  <summary>Deployment notes and limitations</summary>
+
+  The free Render deployment runs the API, dispatcher, and worker processes within one web service because the free plan does not provide separate background worker services. They remain separate processes and can be deployed independently on infrastructure that supports that arrangement. The free PostgreSQL instance has a limited lifetime, and the free services may sleep when idle.
+</details>
+
 ### [Payment Recovery AI](https://github.com/Abhayraj0Anegundi/payment-recovery-ai)
 
 A payment-failure recovery prototype combining a Flask/SQLite backend with a React dashboard. It classifies failure causes, applies a fixed recovery strategy, uses Gemini for ambiguous cases and customer-facing Hinglish messages, and verifies Razorpay webhook signatures.
@@ -46,8 +66,8 @@ A completed, offline-first voice assistant for Windows 11, combining local langu
 
 ## Technologies
 
-**Backend:** Python · Flask · SQLite  
-**Frontend:** JavaScript · React · Vite · Tailwind CSS  
+**Backend:** Python · FastAPI · Flask · SQLite · PostgreSQL · Redis Streams  
+**Frontend:** TypeScript · JavaScript · React · Vite · Tailwind CSS  
 **AI integration:** Gemini API · Ollama · Llama 3.1  
 **Voice:** faster-whisper · Silero · Kokoro  
 **Payments:** Razorpay test mode
