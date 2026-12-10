@@ -12,6 +12,37 @@ I’m a Computer Science (IoT) student at Christ University, interested in build
 
 A distributed task execution platform built around durable queueing and independently operating workers. It provides task submission, execution tracking, retries, cancellation, failure handling, and live service monitoring through a web dashboard.
 
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Abhayraj0Anegundi/FLOWGRID/main/docs/images/dashboard-overview.png" alt="FLOWGRID dashboard overview showing task metrics, recent executions and workers" width="100%">
+</p>
+<p align="center">
+  <em>Live overview — task execution, status distribution and worker activity.</em>
+</p>
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="https://raw.githubusercontent.com/Abhayraj0Anegundi/FLOWGRID/main/docs/images/execution-health.png" alt="FLOWGRID execution health dashboard" width="100%">
+    </td>
+    <td width="50%">
+      <img src="https://raw.githubusercontent.com/Abhayraj0Anegundi/FLOWGRID/main/docs/images/queue-topology.png" alt="FLOWGRID queue topology and dispatcher monitoring" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Execution health and service monitoring</sub></td>
+    <td align="center"><sub>Queue topology and dispatcher status</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <img src="https://raw.githubusercontent.com/Abhayraj0Anegundi/FLOWGRID/main/docs/images/task-retry.png" alt="FLOWGRID task inspector showing retry history" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><sub>Task inspector and retry history</sub></td>
+  </tr>
+</table>
+
 <p align="center">
   <a href="https://flowgrid-demo.onrender.com">
     <img src="https://flowgrid-demo.onrender.com" alt="FLOWGRID live dashboard" width="100%">
