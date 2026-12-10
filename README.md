@@ -28,24 +28,6 @@ A distributed task execution platform built around durable queueing and independ
   The free Render deployment runs the API, dispatcher, and worker processes within one web service because the free plan does not provide separate background worker services. They remain separate processes and can be deployed independently on infrastructure that supports that arrangement. The free PostgreSQL instance has a limited lifetime, and the free services may sleep when idle.
 </details>
 
-### [Payment Recovery AI](https://github.com/Abhayraj0Anegundi/payment-recovery-ai)
-
-A payment-failure recovery prototype combining a Flask/SQLite backend with a React dashboard. It classifies failure causes, applies a fixed recovery strategy, uses Gemini for ambiguous cases and customer-facing Hinglish messages, and verifies Razorpay webhook signatures.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Abhayraj0Anegundi/payment-recovery-ai/main/docs/screenshots/05-dashboard-overview.png" alt="Payment Recovery AI dashboard overview" width="100%">
-</p>
-
-- **Focus:** backend workflows · bounded AI integration · audit logging · webhook verification
-- **Stack:** Python · Flask · SQLite · React · JavaScript · Gemini API · Razorpay test mode
-- **Explore:** [Source code](https://github.com/Abhayraj0Anegundi/payment-recovery-ai) · [Live demo](https://payment-recovery-ai.onrender.com)
-
-<details>
-  <summary>Demo scope and limitations</summary>
-
-  Razorpay runs in test mode. Some payment links are mocks, and recovery outcomes are simulated. Any recovery-rate figures are not real-world results; this project does not demonstrate real customer transactions or financial impact.
-</details>
-
 ### [IGRUS](https://github.com/Abhayraj0Anegundi/IGRUS)
 
 A completed, offline-first voice assistant for Windows 11, combining local language and speech components with guarded computer actions.
@@ -62,6 +44,24 @@ A completed, offline-first voice assistant for Windows 11, combining local langu
   <summary>Project status and limitations</summary>
 
   The project is described as early access and not production-ready. It was developed and tried on one computer; behavior on other computers, current microphone and speaker behavior, and independent security review are not verified.
+</details>
+
+### [Payment Recovery AI](https://github.com/Abhayraj0Anegundi/payment-recovery-ai)
+
+A payment-failure recovery prototype combining a Flask/SQLite backend with a React dashboard. It classifies failure causes, applies a fixed recovery strategy, uses Gemini for ambiguous cases and customer-facing Hinglish messages, and verifies Razorpay webhook signatures.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Abhayraj0Anegundi/payment-recovery-ai/main/docs/screenshots/05-dashboard-overview.png" alt="Payment Recovery AI dashboard overview" width="100%">
+</p>
+
+- **Focus:** backend workflows · bounded AI integration · audit logging · webhook verification
+- **Stack:** Python · Flask · SQLite · React · JavaScript · Gemini API · Razorpay test mode
+- **Explore:** [Source code](https://github.com/Abhayraj0Anegundi/payment-recovery-ai) · [Live demo](https://payment-recovery-ai.onrender.com)
+
+<details>
+  <summary>Demo scope and limitations</summary>
+
+  Razorpay runs in test mode. Some payment links are mocks, and recovery outcomes are simulated. Any recovery-rate figures are not real-world results; this project does not demonstrate real customer transactions or financial impact.
 </details>
 
 ## Technologies
