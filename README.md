@@ -71,6 +71,13 @@ A team-built, climate-resilience screening prototype for Bengaluru. It explores 
 - **Team:** Team Abyss · CODE4CLIMATE, Problem Statement 7
 - **Explore:** [Repository](https://github.com/bhuvang14/RetrofitIQ) · [My merged pull requests](https://github.com/bhuvang14/RetrofitIQ/pulls?q=is%3Apr+author%3AAbhayraj0Anegundi+is%3Amerged)
 
+**Screenshots**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/bhuvang14/RetrofitIQ/main/docs/images/3d-view.png" alt="RetrofitIQ 3D Bengaluru storm simulation view" width="49%">
+  <img src="https://raw.githubusercontent.com/bhuvang14/RetrofitIQ/main/docs/images/portfolios.png" alt="RetrofitIQ infrastructure upgrade portfolio comparison" width="49%">
+</p>
+
 ## Technologies
 
 **Backend:** Python · FastAPI · Flask · SQLite · PostgreSQL · Redis Streams  
