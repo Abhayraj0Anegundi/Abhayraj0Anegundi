@@ -71,12 +71,19 @@ A team-built, climate-resilience screening prototype for Bengaluru. It explores 
 - **Team:** Team Abyss · CODE4CLIMATE, Problem Statement 7
 - **Explore:** [Repository](https://github.com/bhuvang14/RetrofitIQ) · [My merged pull requests](https://github.com/bhuvang14/RetrofitIQ/pulls?q=is%3Apr+author%3AAbhayraj0Anegundi+is%3Amerged)
 
-**Screenshots**
+## Screenshots
 
+<p align="center"><strong>01 · 3D STORM SCENARIO</strong></p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/bhuvang14/RetrofitIQ/main/docs/images/3d-view.png" alt="RetrofitIQ 3D Bengaluru storm simulation view" width="49%">
-  <img src="https://raw.githubusercontent.com/bhuvang14/RetrofitIQ/main/docs/images/portfolios.png" alt="RetrofitIQ infrastructure upgrade portfolio comparison" width="49%">
+  <img src="https://raw.githubusercontent.com/bhuvang14/RetrofitIQ/main/docs/images/3d-view.png" alt="RetrofitIQ dashboard showing a 3D Bengaluru storm scenario, mapped infrastructure and modelled service impacts" width="100%">
 </p>
+<p align="center"><sub>Explore mapped infrastructure and the modelled cascade under an illustrative rainfall scenario.</sub></p>
+
+<p align="center"><strong>02 · INFRASTRUCTURE UPGRADE COMPARISON</strong></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/bhuvang14/RetrofitIQ/main/docs/images/portfolios.png" alt="RetrofitIQ adaptation screen comparing grey, nature-based and mixed upgrade portfolios with before-and-after modelled outcomes" width="100%">
+</p>
+<p align="center"><sub>Compare grey, nature-based and mixed portfolios, with costs and modelled service outcomes clearly labelled as estimates or assumptions.</sub></p>
 
 ## Technologies
 
