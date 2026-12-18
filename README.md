@@ -59,6 +59,18 @@ A payment-failure recovery prototype combining a Flask/SQLite backend with a Rea
   Razorpay runs in test mode. Some payment links are mocks, and recovery outcomes are simulated. Any recovery-rate figures are not real-world results; this project does not demonstrate real customer transactions or financial impact.
 </details>
 
+
+## Selected team project
+
+### [RetrofitIQ](https://github.com/bhuvang14/RetrofitIQ)
+
+A team-built, climate-resilience screening prototype for Bengaluru. It explores how illustrative storm scenarios could affect drainage, roads, power and access to public facilities, then compares potential infrastructure upgrades. **This is a screening-level prototype, not a validated flood forecast or certified engineering design.**
+
+- **My contributions:** API contracts · backend development · web application integration · testing
+- **Stack:** Python · FastAPI · React · TypeScript · NetworkX · geospatial datasets
+- **Team:** Team Abyss · CODE4CLIMATE, Problem Statement 7
+- **Explore:** [Repository](https://github.com/bhuvang14/RetrofitIQ) · [My merged pull requests](https://github.com/bhuvang14/RetrofitIQ/pulls?q=is%3Apr+author%3AAbhayraj0Anegundi+is%3Amerged)
+
 ## Technologies
 
 **Backend:** Python · FastAPI · Flask · SQLite · PostgreSQL · Redis Streams  
